@@ -1,0 +1,81 @@
+.seat {
+  width: 34px;
+  height: 30px;
+  border: none;
+  border-radius: var(--radius-sm) var(--radius-sm) 0 0;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.4);
+  position: relative;
+  flex-shrink: 0;
+}
+
+/* Chair leg shadow */
+.seat::after {
+  content: '';
+  position: absolute;
+  bottom: -3px;
+  left: 3px;
+  right: 3px;
+  height: 3px;
+  border-radius: 0 0 3px 3px;
+  background: rgba(0, 0, 0, 0.3);
+}
+
+/* Small variant for lateral and balcony sections */
+.small {
+  width: 26px;
+  height: 22px;
+}
+
+.small::after {
+  bottom: -2px;
+  height: 2px;
+  left: 2px;
+  right: 2px;
+}
+
+.seatNumber {
+  font-size: 0.57rem;
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.92);
+  line-height: 1;
+  pointer-events: none;
+}
+
+.small .seatNumber {
+  font-size: 0.46rem;
+}
+
+/* ── States ────────────────────────────────────────────── */
+.available {
+  background-color: var(--color-seat-available);
+}
+
+.available:hover:not(:disabled) {
+  background-color: var(--color-seat-available-hover);
+  transform: translateY(-3px);
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+}
+
+.occupied {
+  background-color: var(--color-seat-occupied);
+  cursor: not-allowed;
+  opacity: 0.72;
+}
+
+.suggested {
+  background-color: var(--color-seat-suggested);
+  border: 2px solid var(--color-seat-suggested-border);
+  transform: translateY(-3px);
+  box-shadow: 0 5px 14px rgba(245, 166, 35, 0.55);
+  animation: pulse 1.3s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { box-shadow: 0 5px 14px rgba(245, 166, 35, 0.4); }
+  50%       { box-shadow: 0 5px 24px rgba(245, 166, 35, 0.85); }
+}

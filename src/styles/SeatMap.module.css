@@ -1,0 +1,87 @@
+.auditorium {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: radial-gradient(ellipse at 50% 20%, #1e1e3c, #0a0a18 78%);
+  border-radius: 20px;
+  padding: 0 48px 32px;
+  box-shadow: 0 10px 48px rgba(0, 0, 0, 0.6);
+  overflow: visible;
+  position: relative;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.auditorium::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 80px;
+  background: linear-gradient(to bottom, rgba(167, 30, 52, 0.1), transparent);
+  border-radius: 20px 20px 0 0;
+  pointer-events: none;
+}
+
+.mainFloor {
+  display: flex;
+  align-items: flex-start;
+  gap: 44px;
+  padding-top: 20px;
+  padding-bottom: 24px;
+}
+
+.levelDivider {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 85%;
+  margin: 4px 0 16px;
+}
+
+.levelLine {
+  flex: 1;
+  height: 1px;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.levelText {
+  font-size: 0.58rem;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.22);
+  white-space: nowrap;
+}
+
+.balconyLevel {
+  display: flex;
+  align-items: flex-start;
+  gap: 36px;
+  padding-bottom: 16px;
+}
+
+.sectionWrapper {
+  display: flex;
+}
+
+.lateralLeft {
+  transform: rotate(20deg);
+  transform-origin: top right;
+}
+
+.lateralRight {
+  transform: rotate(-20deg);
+  transform-origin: top left;
+}
+
+.balconyLeft {
+  transform: rotate(12deg);
+  transform-origin: top right;
+}
+
+.balconyRight {
+  transform: rotate(-12deg);
+  transform-origin: top left;
+}

@@ -1,0 +1,126 @@
+.footer {
+  background: var(--color-stage);
+  color: rgba(255, 255, 255, 0.72);
+  margin-top: 48px;
+}
+
+.inner {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 36px 40px 24px;
+}
+
+/* ── Top row: brand ────────────────────────────────────── */
+.topRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 28px;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.brand {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.brandName {
+  font-size: 1.5rem;
+  font-weight: 900;
+  color: var(--color-primary-light);
+  letter-spacing: 0.1em;
+}
+
+.brandTagline {
+  font-size: 0.76rem;
+  color: rgba(255, 255, 255, 0.45);
+  letter-spacing: 0.03em;
+}
+
+/* ── Contact cards row ─────────────────────────────────── */
+.contactRow {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+  margin-bottom: 28px;
+}
+
+.contactCard {
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: var(--radius-md);
+  padding: 16px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  text-decoration: none;
+}
+
+.contactCardLink {
+  border-color: rgba(24, 119, 242, 0.35);
+  transition: background 0.18s, border-color 0.18s;
+  cursor: pointer;
+}
+
+.contactCardLink:hover {
+  background: rgba(24, 119, 242, 0.12);
+  border-color: rgba(24, 119, 242, 0.6);
+}
+
+.contactCardLink .contactCardTitle {
+  color: #5b9bd5;
+}
+
+.contactCardLink .contactCardValue {
+  color: rgba(255, 255, 255, 0.75);
+}
+
+.contactCardIcon {
+  font-size: 1.1rem;
+  margin-bottom: 2px;
+}
+
+.contactCardTitle {
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--color-primary-light);
+}
+
+.contactCardValue {
+  font-size: 0.84rem;
+  color: rgba(255, 255, 255, 0.7);
+  line-height: 1.4;
+}
+
+/* ── Copyright bar ─────────────────────────────────────── */
+.dividerLine {
+  height: 1px;
+  background: rgba(255, 255, 255, 0.08);
+  margin-bottom: 16px;
+}
+
+.copyright {
+  font-size: 0.72rem;
+  color: rgba(255, 255, 255, 0.3);
+  text-align: center;
+}
+
+@media (max-width: 900px) {
+  .contactRow {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 560px) {
+  .contactRow {
+    grid-template-columns: 1fr;
+  }
+  .topRow {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
